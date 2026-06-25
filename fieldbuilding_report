@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Field Building Briefing — Consciousness Research · Digital Minds · June 2026</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #1a1a18;
+    background: #fafaf8;
+    padding: 1rem 1rem 2rem;
+  }
+
+  .page {
+    max-width: 780px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #e8e6df;
+    border-radius: 4px;
+    padding: 2rem 2.75rem;
+  }
+
+  /* Header */
+  .meta {
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #888780;
+    margin-bottom: 8px;
+  }
+
+  .hero {
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #1a1a18;
+    border-left: 3px solid #7F77DD;
+    padding-left: 14px;
+    margin-bottom: 1.25rem;
+  }
+
+  /* Dividers & eyebrows */
+  .divider {
+    border: none;
+    border-top: 1px solid #e8e6df;
+    margin: 1.1rem 0 0.9rem;
+  }
+
+  .eyebrow {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #888780;
+    margin-bottom: 8px;
+  }
+
+  /* Cards */
+  .card {
+    border: 1px solid #e8e6df;
+    border-radius: 8px;
+    padding: 0.7rem 1rem;
+    margin-bottom: 8px;
+    background: #ffffff;
+  }
+
+  .card-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1a1a18;
+    margin-bottom: 5px;
+  }
+
+  ul.bul {
+    padding-left: 1rem;
+    list-style: disc;
+  }
+
+  ul.bul li {
+    font-size: 13px;
+    color: #5f5e5a;
+    line-height: 1.5;
+    margin-bottom: 3px;
+  }
+
+  ul.bul li strong { color: #1a1a18; font-weight: 500; }
+
+  .sub-note {
+    display: block;
+    font-size: 11.5px;
+    color: #888780;
+    font-style: italic;
+    margin-top: 3px;
+  }
+
+  /* Metric grid */
+  .metric-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin: 0.6rem 0 0.4rem;
+  }
+
+  .metric-card {
+    background: #f4f2eb;
+    border-radius: 6px;
+    padding: 0.6rem 0.8rem;
+  }
+
+  .metric-label {
+    font-size: 11px;
+    color: #5f5e5a;
+    margin-bottom: 3px;
+    line-height: 1.3;
+  }
+
+  .metric-value {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1a1a18;
+    line-height: 1.2;
+  }
+
+  /* Trifecta */
+  .trifecta-wrap {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    margin: 0.4rem 0 0.5rem;
+  }
+
+  .trifecta-wrap p {
+    font-size: 13px;
+    color: #5f5e5a;
+    line-height: 1.55;
+    flex: 1;
+  }
+
+  /* Opportunity grid */
+  .opp-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    margin: 0.5rem 0;
+  }
+
+  .opp-card {
+    border-radius: 8px;
+    padding: 0.65rem 0.85rem;
+  }
+
+  .opp-card.teal  { background: #E1F5EE; border: 1px solid #5DCAA5; }
+  .opp-card.purple{ background: #EEEDFE; border: 1px solid #AFA9EC; }
+  .opp-card.amber { background: #FAEEDA; border: 1px solid #EF9F27; }
+
+  .opp-card.teal  .opp-title { color: #085041; }
+  .opp-card.purple .opp-title { color: #3C3489; }
+  .opp-card.amber  .opp-title { color: #633806; }
+
+  .opp-card.teal  .opp-body { color: #0F6E56; }
+  .opp-card.purple .opp-body { color: #534AB7; }
+  .opp-card.amber  .opp-body { color: #854F0B; }
+
+  .opp-title { font-size: 13px; font-weight: 600; margin-bottom: 5px; }
+  .opp-body  { font-size: 12px; line-height: 1.5; }
+
+  /* Tables */
+  .tbl-wrap { overflow-x: auto; margin: 0.75rem 0; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+  }
+
+  th {
+    font-size: 10.5px;
+    font-weight: 600;
+    text-align: left;
+    color: #5f5e5a;
+    padding: 7px 10px;
+    border-bottom: 1px solid #d3d1c7;
+    background: #f4f2eb;
+  }
+
+  td {
+    padding: 8px 10px;
+    border-bottom: 1px solid #e8e6df;
+    color: #5f5e5a;
+    vertical-align: top;
+    line-height: 1.5;
+  }
+
+  tr:last-child td { border-bottom: none; }
+
+  td:first-child { color: #1a1a18; font-weight: 500; }
+
+  /* Closing card */
+  .closing {
+    border-left: 3px solid #7F77DD;
+    padding-left: 1rem;
+    margin-top: 0.9rem;
+  }
+
+  .closing-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #534AB7;
+    margin-bottom: 4px;
+  }
+
+  .closing-body {
+    font-size: 12.5px;
+    color: #5f5e5a;
+    line-height: 1.55;
+  }
+
+  .footnote {
+    font-size: 11px;
+    color: #888780;
+    font-style: italic;
+    margin-top: 1rem;
+    line-height: 1.5;
+    border-top: 1px solid #e8e6df;
+    padding-top: 0.75rem;
+  }
+
+  @media (max-width: 600px) {
+    .page { padding: 1.5rem 1.25rem; }
+    .metric-grid { grid-template-columns: 1fr 1fr; }
+    .opp-grid { grid-template-columns: 1fr; }
+    .trifecta-wrap { flex-direction: column; align-items: flex-start; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <p class="meta">Field Building Briefing &nbsp;·&nbsp; Angie Normandale &nbsp;·&nbsp; <a href="mailto:angie@aintelope.net" style="color:#888780;text-decoration:none">angie@aintelope.net</a> &nbsp;·&nbsp; Edge Esmeralda &nbsp;·&nbsp; June 2026</p>
+  <p class="hero">Consciousness science is entering the AI conversation before we have the infrastructure to handle it. This is the window to build it.</p>
+
+  <hr class="divider">
+  <p class="eyebrow">Why this matters</p>
+  <div class="card">
+    <ul class="bul">
+      <li><strong>Black swan</strong> &nbsp;|&nbsp; Consciousness <em>before AGI</em></li>
+      <li><strong>Time sensitivity</strong> &nbsp;|&nbsp; Incoming IPO capital. 12–18m window of opportunity</li>
+      <li><strong>History</strong> &nbsp;|&nbsp; Cognitive science (1970s), climate science (1980s), synthetic biology (2000s). Accelerated through bottlenecks/unlocks: shared infra, agreement on terms, academic legitimacy</li>
+    </ul>
+  </div>
+
+  <hr class="divider">
+  <p class="eyebrow">Current state of the field</p>
+  <div class="metric-grid">
+    <div class="metric-card"><p class="metric-label">ML researchers — frontier labs</p><p class="metric-value">~8–15 FTEs</p></div>
+    <div class="metric-card"><p class="metric-label">ML researchers — non-lab orgs</p><p class="metric-value">~5–10 FTEs</p></div>
+    <div class="metric-card"><p class="metric-label">ML researchers — academia</p><p class="metric-value">~5–15 FTEs</p></div>
+    <div class="metric-card"><p class="metric-label">Cognitive scientists — machine consciousness focus</p><p class="metric-value">~15–30 FTEs</p></div>
+    <div class="metric-card"><p class="metric-label">Cognitive scientists — all consciousness research</p><p class="metric-value">~200–400 FTEs</p></div>
+    <div class="metric-card"><p class="metric-label">Total active interdisciplinary FTEs</p><p class="metric-value">&lt;70 FTEs</p></div>
+  </div>
+  <p style="font-size:11px;color:#888780;font-style:italic;margin-top:4px">Estimated aggregated from PT and FT roles, not headcounts. Error margins of 50% either side.</p>
+
+  <hr class="divider">
+  <p class="eyebrow">The trifecta problem</p>
+  <div class="trifecta-wrap">
+    <svg viewBox="0 0 220 192" width="210" height="192" style="flex-shrink:0" role="img" aria-label="Triangle showing philosophy of mind, neuroscience, and ML/AI at three corners with consciousness science at the centre">
+      <title>The trifecta</title>
+      <polygon points="110,10 208,178 12,178" fill="#f4f2eb" stroke="#d3d1c7" stroke-width="1.5"/>
+      <rect x="54" y="2" width="112" height="36" rx="6" fill="#EEEDFE" stroke="#AFA9EC" stroke-width="1"/>
+      <text x="110" y="16" text-anchor="middle" font-size="10" font-weight="600" fill="#3C3489" font-family="Inter,sans-serif">Philosophy of mind</text>
+      <text x="110" y="30" text-anchor="middle" font-size="9" fill="#534AB7" font-family="Inter,sans-serif">conceptual grounding</text>
+      <rect x="6" y="158" width="96" height="34" rx="6" fill="#FAECE7" stroke="#F0997B" stroke-width="1"/>
+      <text x="54" y="172" text-anchor="middle" font-size="10" font-weight="600" fill="#712B13" font-family="Inter,sans-serif">Neuroscience</text>
+      <text x="54" y="186" text-anchor="middle" font-size="9" fill="#993C1D" font-family="Inter,sans-serif">empirical base</text>
+      <rect x="116" y="158" width="90" height="34" rx="6" fill="#E1F5EE" stroke="#5DCAA5" stroke-width="1"/>
+      <text x="161" y="172" text-anchor="middle" font-size="10" font-weight="600" fill="#085041" font-family="Inter,sans-serif">ML / AI</text>
+      <text x="161" y="186" text-anchor="middle" font-size="9" fill="#0F6E56" font-family="Inter,sans-serif">builds systems</text>
+      <ellipse cx="110" cy="108" rx="44" ry="28" fill="#7F77DD" stroke="#534AB7" stroke-width="1.5"/>
+      <text x="110" y="104" text-anchor="middle" font-size="10" font-weight="600" fill="#EEEDFE" font-family="Inter,sans-serif">Consciousness</text>
+      <text x="110" y="118" text-anchor="middle" font-size="9" fill="#CECBF6" font-family="Inter,sans-serif">science</text>
+    </svg>
+    <p>Consciousness science sits at the intersection of three disciplines that currently work in silos. Progress requires all three.</p>
+  </div>
+
+  <div class="card">
+    <p class="card-title">Barriers to research engagement</p>
+    <ul class="bul">
+      <li>Get overwhelmed by new vocab. Assume "we know nothing"</li>
+      <li>Or take surface-level knowledge and port it to familiar ML methods → undermines progress, doesn't cache out for human consciousness</li>
+      <li>Reputation — no career paths, funding, "weird"</li>
+      <li>Threshold concepts create invisible barriers
+        <span class="sub-note">Ideas that, once understood, transform how a field is seen — but before that, feel counterintuitive or incoherent. Without scaffolded introduction, researchers bounce off rather than through them.</span>
+      </li>
+    </ul>
+  </div>
+
+  <hr class="divider">
+  <p class="eyebrow">Best practice</p>
+  <div class="tbl-wrap">
+    <table>
+      <colgroup>
+        <col style="width:20%"><col style="width:18%"><col style="width:18%"><col style="width:44%">
+      </colgroup>
+      <thead>
+        <tr><th>Event / initiative</th><th>Type</th><th>Cost</th><th>Outcomes</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Templeton COGITATE</td><td>Nonprofit science grant</td><td>~$20M; 5–10yr; 6 labs</td><td>Unexpected empirical findings but not full progress</td></tr>
+        <tr><td>Edge Esmeralda</td><td>Residency</td><td></td><td>High value collabs and connections which accelerate several pathways in field simultaneously</td></tr>
+        <tr><td>Rethink Priorities — Digital Consciousness</td><td>Philosophy, field scanning</td><td>~$500–800K/yr (Worldview Investigations subset of $7.5M org budget)</td><td>Field scanning, probabilistic model based on theories, new funding consortium, new entrants to field</td></tr>
+        <tr><td>CIMC inaugural grants (2025)</td><td>ML, philosophy, cogsci, interdisciplinary</td><td>~$500k /year</td><td>Publications, new teams and maturing existing teams</td></tr>
+        <tr><td>AAAI Symposium on Machine Consciousness</td><td>First frontier ML event on consciousness</td><td>$10–50k</td><td>Emergent structure across theories, ideas for field building</td></tr>
+        <tr><td>AGI 2026 Workshop on Machine Phenomenology</td><td>ML + philosophy of mind</td><td>$10k</td><td>TBD</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <hr class="divider">
+  <p class="eyebrow">Low-hanging fruit: where intervention has leverage</p>
+  <div class="opp-grid">
+    <div class="opp-card teal"><p class="opp-title">Field coordination org</p><p class="opp-body">Digital Minds as connective tissue between labs, funders, and academics. Galvanise rather than produce. Prevent the QRI isolation pattern repeating.</p></div>
+    <div class="opp-card purple"><p class="opp-title">Points of convergence</p><p class="opp-body">Conferences, fellowships, adversarial collaborations. COGITATE model replicated for human–AI comparisons. Preserve multi-hypothesis space — resist premature consensus.</p></div>
+    <div class="opp-card amber"><p class="opp-title">ML onboarding curriculum</p><p class="opp-body">Automated tools and structured curricula addressing threshold concepts. Lower the barrier from "weird and unfunded" to "tractable and career-viable."</p></div>
+    <div class="opp-card teal"><p class="opp-title">Senior researcher attraction</p><p class="opp-body">Schmidt/Templeton-style fellowships, PhD cohorts, VC accelerators. One senior ML researcher who takes this seriously is worth 50 junior converts.</p></div>
+  </div>
+
+  <hr class="divider">
+  <p class="eyebrow">Risks, rewards, and opportunity matrix</p>
+  <div class="tbl-wrap">
+    <table>
+      <colgroup>
+        <col style="width:25%"><col style="width:17%"><col style="width:15%"><col style="width:15%"><col style="width:28%">
+      </colgroup>
+      <thead>
+        <tr><th>Intervention</th><th>Est. funding / yr</th><th>Research impact</th><th>Field growth</th><th>Risks</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Field coordination organisation</td><td>$500K–2M</td><td>&#9679;&#9679;&#9679; High</td><td>&#9679;&#9679;&#9679; High</td><td>Execution; coordination is hard to fund as its own category</td></tr>
+        <tr><td>Adversarial collaboration — project, prize etc</td><td>$50k–10m / project</td><td>&#9679;&#9679;&#9679; Very high</td><td>&#9679;&#9679; Medium</td><td>Single track, no useful outcomes</td></tr>
+        <tr><td>Researcher fellowships / PhDs</td><td>$150–300K / person</td><td>&#9679;&#9679; High</td><td>&#9679;&#9679; Medium</td><td>Talent scarcity; 2–3yr to see returns</td></tr>
+        <tr><td>Conferences, workshops</td><td>Wide range</td><td>&#9679;&#9679; Medium</td><td>&#9679;&#9679; High</td><td>Low; high visibility, easy to execute</td></tr>
+        <tr><td>ML onboarding curriculum + tools</td><td>$100–200K build</td><td>&#9679; Medium (indirect)</td><td>&#9679;&#9679; High</td><td>Low; scalable once built</td></tr>
+        <tr><td>VC accelerator</td><td>$1M–10M fund</td><td>&#9679;&#9679; Medium</td><td>&#9679;&#9679; High</td><td>Ethical misalignment</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="closing">
+    <p class="closing-title">When we work together, new directions become visible</p>
+    <p class="closing-body">COGITATE produced empirical findings neither IIT nor GWT expected. The Anthropic emotions paper revealed affect-adjacent representations no one had been looking for. Connectome harmonics research links mathematical structure to phenomenology in ways no single discipline could reach. The breakthroughs we cannot predict are the ones that require two fields in conversation — and right now, they are not talking.</p>
+  </div>
+
+  <p class="footnote">Sources: Rethink Priorities Digital Consciousness Model (2025–26); Digital Minds 2025 Year in Review; AAAI 2026 Symposium proceedings; CIMC grant programme; Long et al. 2024; Anthis et al. 2025. FTE estimates are best-guess ranges, not audited headcounts.</p>
+
+</div>
+</body>
+</html>
